@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cyber System Health Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="bg"></div>
+<header>
+<h1>🛡️ Cyber System Health Dashboard</h1>
+<button id="themeBtn">Toggle Theme</button>
+</header>
+
+<div class="grid">
+<div class="card"><h3>Operating System</h3><p id="os"></p></div>
+<div class="card"><h3>Browser</h3><p id="browser"></p></div>
+<div class="card"><h3>Screen</h3><p id="screen"></p></div>
+<div class="card"><h3>Network</h3><p id="network"></p></div>
+<div class="card"><h3>Battery</h3><p id="battery">Loading...</p></div>
+<div class="card"><h3>Clock</h3><p id="clock"></p></div>
+</div>
+
+<div class="card chart-wrap">
+<h2>Live Activity Monitor</h2>
+<canvas id="chart"></canvas>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
